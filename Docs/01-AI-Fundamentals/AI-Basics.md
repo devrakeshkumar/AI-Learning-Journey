@@ -1,69 +1,170 @@
 # AI Basics
+---
 
 ## What is AI?
 
-Machines performing tasks that normally require human intelligence.
+Artificial Intelligence (AI) refers to machines performing tasks that normally require human intelligence.
 
 Examples:
+
 - ChatGPT answering questions
 - Voice assistants
 - Recommendation systems
-- Self-driving cars
+- Self-driving vehicles
+
+AI is the broadest category in this learning journey.
+
+---
 
 ## What is Machine Learning?
 
-A subset of AI where systems learn patterns from data instead of developers explicitly writing all the rules.
+Machine Learning (ML) is a subset of AI.
+
+Instead of developers explicitly writing all the rules, systems learn patterns from data.
 
 Example:
-Rather than writing thousands of rules to detect spam emails, a model learns from examples of spam and non-spam emails.
+
+Instead of writing thousands of rules to detect spam emails, a model learns from examples of spam and non-spam emails.
+
+### Traditional Programming
+
+```text
+Rules + Data
+      ↓
+   Output
+```
+
+### Machine Learning
+
+```text
+Data + Expected Output
+            ↓
+      Learned Rules
+```
+
+---
 
 ## What is Deep Learning?
 
-A subset of Machine Learning that uses Neural Networks.
+Deep Learning is a subset of Machine Learning.
 
-Neural Networks are computing models inspired by how the human brain processes information through interconnected nodes.
+It uses Neural Networks to learn complex patterns from large amounts of data.
 
-Common applications:
+Neural Networks are computing models inspired by the way the human brain processes information through interconnected nodes.
+
+Common use cases:
+
 - Image recognition
 - Speech recognition
 - Language understanding
+- Generative AI
+
+---
 
 ## What is Generative AI?
 
-A subset of Deep Learning focused on creating new content.
+Generative AI is a subset of Deep Learning focused on creating new content.
 
 Examples:
+
 - ChatGPT generates text
-- Copilot generates code
+- Microsoft Copilot generates code
 - DALL-E generates images
 - Suno generates music
 
-## Relationship
+Unlike traditional AI that focuses on classification or prediction, Generative AI creates new content.
 
-Examples of LLMs:
+---
+
+## Applications vs Models
+
+### Applications
+
+Applications are products used by end users.
+
+Examples:
+
 - ChatGPT
 - Microsoft Copilot
-- Claude
-- Gemini
+- Claude App
+- Gemini App
 
+### Models
+
+Models provide the intelligence behind applications.
+
+Examples:
+
+- GPT (OpenAI)
+- Claude (Anthropic)
+- Gemini (Google)
+
+Example:
+
+```text
+ChatGPT
+    ↓
+Uses GPT Model
+
+Microsoft Copilot
+    ↓
+Uses LLMs to generate responses
+```
+
+---
+
+## Relationship Between Concepts
+
+```text
 AI
 └── Machine Learning
     └── Deep Learning
         └── Generative AI
             ├── LLMs (Text Generation)
-            │   ├── GPT (Generative Pre-trained Transformer) (Company : OpenAI)
-            │   ├── Claude (Company : Anthropic)
-            │   └── Gemini (Company : Google)
+            │   ├── GPT (OpenAI)
+            │   ├── Claude (Anthropic)
+            │   └── Gemini (Google)
             │
             ├── Image Models
             │   ├── DALL-E
             │   └── Midjourney
             │
             ├── Audio Models
+            │
             └── Video Models
+```
 
-Applications:
-- ChatGPT
-- Microsoft Copilot
-- Claude App
-- Gemini App
+---
+
+## Key Learnings
+
+- AI is the broadest category.
+- Machine Learning is a subset of AI.
+- Deep Learning is a subset of Machine Learning.
+- Generative AI focuses on creating content.
+- LLMs are one category of Generative AI.
+- GPT, Claude, and Gemini are examples of LLMs.
+- ChatGPT and Copilot are applications.
+- Applications use AI models to generate responses.
+
+---
+
+## Revision Notes
+
+When revisiting this topic:
+
+Remember this hierarchy:
+
+```text
+AI
+ ↓
+Machine Learning
+ ↓
+Deep Learning
+ ↓
+Generative AI
+ ↓
+LLMs
+ ↓
+GPT / Claude / Gemini
+```
