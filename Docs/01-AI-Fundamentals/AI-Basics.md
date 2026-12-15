@@ -1,5 +1,4 @@
 # AI Basics
----
 
 ## What is AI?
 
