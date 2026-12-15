@@ -40,17 +40,30 @@ Examples:
 
 ## Relationship
 
-AI
-│
-├── Machine Learning
-│   │
-│   ├── Deep Learning
-│   │   │
-│   │   ├── Generative AI
-│   │   │   └── LLMs (ChatGPT, Claude, Gemini)
-
 Examples of LLMs:
 - ChatGPT
 - Microsoft Copilot
 - Claude
 - Gemini
+
+AI
+└── Machine Learning
+    └── Deep Learning
+        └── Generative AI
+            ├── LLMs (Text Generation)
+            │   ├── GPT (Generative Pre-trained Transformer) (Company : OpenAI)
+            │   ├── Claude (Company : Anthropic)
+            │   └── Gemini (Company : Google)
+            │
+            ├── Image Models
+            │   ├── DALL-E
+            │   └── Midjourney
+            │
+            ├── Audio Models
+            └── Video Models
+
+Applications:
+- ChatGPT
+- Microsoft Copilot
+- Claude App
+- Gemini App
