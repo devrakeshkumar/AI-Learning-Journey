@@ -1,19 +1,22 @@
-
 # Current Topic
 
 Current Topic:
-AI Fundamentals
+LLM Basics
 
-Pending Topics
+Topics Completed
 
-- [ ] What is AI?
-- [ ] What is Machine Learning?
-- [ ] What is Deep Learning?
-- [ ] What is Generative AI?
-- [ ] What is an LLM?
+- [x] What is AI?
+- [x] What is Machine Learning?
+- [x] What is Deep Learning?
+- [x] What is Generative AI?
+- [x] What is an LLM?
 
-Status:
-In Progress
+Current Learning
+
+- [ ] What is a Token?
+- [ ] Why Tokens Matter?
+- [ ] Input Tokens
+- [ ] Output Tokens
 
 Next Topic:
 Prompt Engineering
